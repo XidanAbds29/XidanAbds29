@@ -25,13 +25,13 @@ jobs:
       # give the snake a dark card so it stays dark on GitHub's light theme too
       - name: Add dark background
         run: |
-          f=dist/github-snake-dark.svg
-          perl -0pi -e 's|(<svg[^>]*>)|$1<rect x="-50%" y="-50%" width="200%" height="200%" fill="#0b0f0d"/>|' "$f"
-          cp "$f" dist/github-snake.svg
+          mkdir -p out
+          perl -0pe 's|(<svg[^>]*>)|$1<rect x="-50%" y="-50%" width="200%" height="200%" fill="#0b0f0d"/>|' dist/github-snake-dark.svg > out/github-snake-dark.svg
+          cp out/github-snake-dark.svg out/github-snake.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
