@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398" role="img" aria-label="More projects: Recommmender, HueHouse, Claydohscope Store, CSE-310 compiler, xv6 kernel work, CSE-318 AI, Java project">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c3f079" stroke-opacity=".045"/></pattern>
+    <style>
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    </style>
+  </defs>
+  <rect width="1200" height="398" rx="16" fill="#0b0f0d"/>
+  <rect width="1200" height="398" rx="16" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="1199" height="397" rx="16" fill="none" stroke="#26332a"/>
+  <text x="32" y="44" class="m" font-size="18"><tspan fill="#c3f079">&gt;</tspan><tspan fill="#eef5e9"> ls ~/projects </tspan><tspan fill="#7d8a80">--all</tspan></text>
+  <text x="1168" y="44" text-anchor="end" class="m" font-size="13" fill="#7d8a80">click to browse every repo ↗</text>
+  <g class="m" font-size="12.5" fill="#7d8a80">
+    <text x="32" y="88">NAME</text><text x="330" y="88">WHAT IT IS</text><text x="1000" y="88">STACK</text>
+  </g>
+  <line x1="32" y1="100" x2="1168" y2="100" stroke="#26332a"/>
+  <g class="s" font-size="16">
+    <text x="32" y="132" fill="#eef5e9">Recommmender <tspan class="m" font-size="11.5" fill="#c3f079">● live</tspan></text><text x="330" y="132" fill="#b9c4bb">Recommendation web app</text><text x="1000" y="132" class="m" font-size="13" fill="#7d8a80">TypeScript</text>
+    <text x="32" y="172" fill="#eef5e9">HueHouse <tspan class="m" font-size="11.5" fill="#c3f079">● live</tspan></text><text x="330" y="172" fill="#b9c4bb">Next.js web app</text><text x="1000" y="172" class="m" font-size="13" fill="#7d8a80">Next.js · TS</text>
+    <text x="32" y="212" fill="#eef5e9">Claydohscope Store</text><text x="330" y="212" fill="#b9c4bb">E-commerce storefront with auth and orders</text><text x="1000" y="212" class="m" font-size="13" fill="#7d8a80">Next.js · Supabase</text>
+    <text x="32" y="252" fill="#eef5e9">CSE-310 Compiler</text><text x="330" y="252" fill="#b9c4bb">Compiler assignments, lexical analysis to code generation</text><text x="1000" y="252" class="m" font-size="13" fill="#7d8a80">C++</text>
+    <text x="32" y="292" fill="#eef5e9">xv6 kernel work</text><text x="330" y="292" fill="#b9c4bb">Operating-systems assignments on the xv6 teaching kernel</text><text x="1000" y="292" class="m" font-size="13" fill="#7d8a80">C</text>
+    <text x="32" y="332" fill="#eef5e9">CSE-318 AI</text><text x="330" y="332" fill="#b9c4bb">Search, constraint satisfaction and game-playing agents</text><text x="1000" y="332" class="m" font-size="13" fill="#7d8a80">Python</text>
+    <text x="32" y="372" fill="#eef5e9">JAVA-PROJECT</text><text x="330" y="372" fill="#b9c4bb">Desktop application</text><text x="1000" y="372" class="m" font-size="13" fill="#7d8a80">Java</text>
+  </g>
+  <g stroke="#1a231d">
+    <line x1="32" y1="148" x2="1168" y2="148"/><line x1="32" y1="188" x2="1168" y2="188"/><line x1="32" y1="228" x2="1168" y2="228"/>
+    <line x1="32" y1="268" x2="1168" y2="268"/><line x1="32" y1="308" x2="1168" y2="308"/><line x1="32" y1="348" x2="1168" y2="348"/>
+  </g>
+</svg>

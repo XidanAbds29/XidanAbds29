@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Now: shipping Clipforge Studio, running NightFall, studying compilers, xv6 and AI search">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c3f079" stroke-opacity=".05"/></pattern>
+    <style>
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+      .row{opacity:0;animation:in .5s ease-out forwards}
+      .r1{animation-delay:.3s}.r2{animation-delay:.6s}.r3{animation-delay:.9s}.r4{animation-delay:1.2s}
+      @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+      .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="270" rx="16" fill="#0b0f0d"/>
+  <rect width="1200" height="270" rx="16" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="1199" height="269" rx="16" fill="none" stroke="#26332a"/>
+  <circle cx="32" cy="30" r="6" fill="#ff5f57" fill-opacity=".85"/><circle cx="52" cy="30" r="6" fill="#febc2e" fill-opacity=".85"/><circle cx="72" cy="30" r="6" fill="#28c840" fill-opacity=".85"/>
+  <text x="96" y="35" class="m" font-size="13" fill="#7d8a80">~/siham — now.txt</text>
+  <line x1="0" y1="56" x2="1200" y2="56" stroke="#26332a"/>
+  <text x="40" y="96" class="m" font-size="18" fill="#c3f079">$ cat now.txt</text>
+  <g class="m" font-size="17">
+    <text x="40" y="136" class="row r1"><tspan fill="#c3f079">+ Shipping </tspan><tspan fill="#eef5e9">Clipforge Studio  </tspan><tspan fill="#7d8a80">paste a YouTube/Twitch link, get captioned vertical clips</tspan></text>
+    <text x="40" y="168" class="row r2"><tspan fill="#c3f079">+ Running  </tspan><tspan fill="#eef5e9">NightFall         </tspan><tspan fill="#7d8a80">a Mafia host so nobody has to sit out as moderator</tspan></text>
+    <text x="40" y="200" class="row r3"><tspan fill="#f2c46d">! Studying </tspan><tspan fill="#eef5e9">compilers · xv6 kernels · AI search &amp; CSPs</tspan></text>
+    <text x="40" y="232" class="row r4"><tspan fill="#ff7a6a">- Avoiding </tspan><tspan fill="#eef5e9">sleep </tspan><tspan fill="#7d8a80">(unsuccessfully)</tspan><tspan class="cur" fill="#c3f079"> ▌</tspan></text>
+  </g>
+</svg>

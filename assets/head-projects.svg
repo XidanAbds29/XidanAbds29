@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Featured projects">
+  <style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}</style>
+  <rect width="1200" height="64" rx="14" fill="#0b0f0d"/>
+  <rect x=".5" y=".5" width="1199" height="63" rx="14" fill="none" stroke="#26332a"/>
+  <text x="32" y="39" class="m" font-size="18"><tspan fill="#c3f079">&gt;</tspan><tspan fill="#eef5e9"> ls ~/projects </tspan><tspan fill="#7d8a80">--featured</tspan></text>
+  <text x="1168" y="39" text-anchor="end" class="m" font-size="13" fill="#7d8a80">click a card to open it ↗</text>
+</svg>

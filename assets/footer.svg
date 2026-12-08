@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="exit 0. Thanks for scrolling this far. Go play a round of NightFall.">
+  <style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+  <rect width="1200" height="64" rx="14" fill="#0b0f0d"/>
+  <rect x=".5" y=".5" width="1199" height="63" rx="14" fill="none" stroke="#26332a"/>
+  <text x="600" y="39" text-anchor="middle" class="m" font-size="15"><tspan fill="#c3f079">exit 0</tspan><tspan fill="#7d8a80">  —  thanks for scrolling this far. go play a round of </tspan><tspan fill="#eef5e9">NightFall</tspan><tspan fill="#7d8a80"> ↗</tspan><tspan class="c" fill="#c3f079"> ▌</tspan></text>
+</svg>
