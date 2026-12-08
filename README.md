@@ -107,14 +107,14 @@ AI-powered microfinance for financial inclusion: AI loan decisions, voice-assist
 ### `> git log --stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XidanAbds29&show_icons=true&hide_border=false&bg_color=0b0f0d&title_color=c3f079&icon_color=c3f079&text_color=b9c4bb&border_color=26332a&border_radius=12" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XidanAbds29&layout=compact&hide_border=false&bg_color=0b0f0d&title_color=c3f079&text_color=b9c4bb&border_color=26332a&border_radius=12" alt="Top languages" />
+  <img width="100%" src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details and contribution graph" />
+</p>
+<p align="center">
+  <img width="49%" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per language" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=XidanAbds29&background=0b0f0d&border=26332a&ring=c3f079&fire=c3f079&currStreakNum=eef5e9&sideNums=eef5e9&currStreakLabel=c3f079&sideLabels=b9c4bb&dates=7d8a80&stroke=26332a&border_radius=12" alt="Streak" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XidanAbds29&bg_color=0b0f0d&color=b9c4bb&line=c3f079&point=eef5e9&area=true&area_color=c3f079&hide_border=true&radius=12" alt="Contribution graph" />
 </p>
 
 <picture>
